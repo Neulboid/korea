@@ -11,14 +11,10 @@
 
 <div class="home-schedule">
   <div class="home-schedule__row">
-    <span class="home-schedule__label">오픈</span>
-    <strong class="home-schedule__value">11월 20일 오후 8시</strong>
+    <span class="home-schedule__label">서버 일정</span>
+    <strong class="home-schedule__value">1월 22일 ~ 28일</strong>
   </div>
-  <div class="home-schedule__row">
-    <span class="home-schedule__label">종료</span>
-    <strong class="home-schedule__value">11월 27일 ➡️ 28일로 넘어가는 밤 12시</strong>
-  </div>
-  <p class="home-schedule__note">
+</div>
     서버 종료 시간과 날짜는 서버의 상황에 따라 단축될 수 있습니다.
   </p>
 </div>
@@ -33,7 +29,7 @@
 
 <div class="home-overview">
   <p>기본 좀보이드 시점, 1인칭, 3인칭 중 취향에 맞는 시점을 선택해 플레이하는 서버로 광전사, 사이보그, 연금술사 등 직업이 있는 RPG 서버입니다.</p>
-  <p>RPG답게 레벨과 각종 강화 시스템이 존재하며, 보스 시스템도 있습니다. (던전맵 X)</p>
+  <p>RPG답게 레벨과 각종 강화 시스템이 존재하며, 보스 시스템도 있습니다. </p>
   <p>각종 퀘스트와 다양한 파밍으로 성장하여 여러 가지 랭킹에 도전하세요!</p>
   <p>유저들과의 거래를 할 수 있는 시장도 존재합니다.</p>
 </div>
