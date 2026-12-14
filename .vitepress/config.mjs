@@ -42,7 +42,6 @@ export default defineConfig({
     // 상단 메뉴
     nav: [
       { text: '홈', link: '/' },
-      { text: '서버 규칙', link: '/rules' },
       { text: '직업', link: '/jobs/' }
     ],
 
@@ -52,7 +51,6 @@ export default defineConfig({
         text: '서버안내',
         items: [
           { text: '위키 홈', link: '/' },
-          { text: '서버 규칙', link: '/rules' },
           { text: '아티팩트', link: '/artifacts' },
           { text: '강화석 & 영약', link: '/enhancement-potions' }
         ]
