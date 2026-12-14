@@ -5,7 +5,7 @@
   <div class="home-hero__tagline">프로젝트 좀보이드 기반 RPG 서버 안내서</div>
 </div>
 
-**[직업 둘러보기](/jobs/)**　　**[서버 규칙 확인](/rules)**
+**[직업 둘러보기](/jobs/)**　
 
 ## 💡 서버 일정
 
@@ -14,9 +14,6 @@
     <span class="home-schedule__label">서버 일정</span>
     <strong class="home-schedule__value">1월 22일 ~ 28일</strong>
   </div>
-</div>
-    서버 종료 시간과 날짜는 서버의 상황에 따라 단축될 수 있습니다.
-  </p>
 </div>
 
 서버 오픈 이후 추가되는 내용은 디스코드에 안내가 되며,
